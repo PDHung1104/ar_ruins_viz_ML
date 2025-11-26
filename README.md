@@ -1,6 +1,6 @@
 ## Group B10 AI/ML Component - Training, Evaluating, and Finetuning Source code.
 
-This directory contains training script, training data, and other related files to run this project.
+This directory contains training script, training data, and other related files to run this project. For details on this component, please refer to this document: https://docs.google.com/document/d/1XkMGI8aJztHUgGptgB8ZTFDEeNTt32KdllGRcCYh640/edit?usp=sharing
 
 # Dependencies:
     - Python 3.10.0 (can use pyenv for Python version management on NUS SoC Compute Cluster)
